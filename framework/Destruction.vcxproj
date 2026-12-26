@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003" DefaultTargets="Build">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{0DD700C5-5A91-49C6-B011-AF63823BD72D}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <RootNamespace>Destruction</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+    <ProjectName>Destruction</ProjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v145</PlatformToolset>
+    <UseDebugLibraries Condition="'$(Configuration)'=='Debug'">true</UseDebugLibraries>
+    <UseDebugLibraries Condition="'$(Configuration)'=='Release'">false</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="PropertySheets">
+    <Import Project="settings\Project.props" />
+  </ImportGroup>
+  <ItemGroup>
+    <None Include="..\build.ps1" />
+    <None Include="data\apex\cover.jpg" />
+    <None Include="data\apex\figure.png" />
+    <None Include="data\apex\scene1.jpg" />
+    <None Include="data\apex\scene2.jpg" />
+    <None Include="data\apex\scene3.jpg" />
+    <None Include="data\battlefield\cover.jpg" />
+    <None Include="data\battlefield\figure.png" />
+    <None Include="data\battlefield\scene1.jpg" />
+    <None Include="data\battlefield\scene2.jpg" />
+    <None Include="data\battlefield\scene3.jpg" />
+    <None Include="data\counterstrike\cover.jpg" />
+    <None Include="data\counterstrike\figure.png" />
+    <None Include="data\counterstrike\scene1.jpg" />
+    <None Include="data\counterstrike\scene2.jpg" />
+    <None Include="data\counterstrike\scene3.jpg" />
+    <None Include="data\fonts\Inter-OFL.txt" />
+    <None Include="data\fonts\Inter400.ttf" />
+    <None Include="data\fonts\Inter500.ttf" />
+    <None Include="data\fonts\Inter600.ttf" />
+    <None Include="data\fonts\Inter700.ttf" />
+    <None Include="data\fonts\Inter800.ttf" />
+    <None Include="data\fonts\Inter900.ttf" />
+    <None Include="data\pubg\cover.jpg" />
+    <None Include="data\pubg\figure.png" />
+    <None Include="data\pubg\review0.mjpg" />
+    <None Include="data\pubg\review2.mjpg" />
+    <None Include="data\pubg\scene1.jpg" />
+    <None Include="data\pubg\scene2.jpg" />
+    <None Include="data\pubg\scene3.jpg" />
+    <None Include="data\rust\cover.jpg" />
+    <None Include="data\rust\figure.png" />
+    <None Include="data\rust\scene1.jpg" />
+    <None Include="data\rust\scene2.jpg" />
+    <None Include="data\rust\scene3.jpg" />
+    <None Include="data\shaders\card.hlsl" />
+    <None Include="data\valorant\cover.jpg" />
+    <None Include="data\valorant\figure.png" />
+    <None Include="data\valorant\review1.mjpg" />
+    <None Include="data\valorant\scene1.jpg" />
+    <None Include="data\valorant\scene2.png" />
+    <None Include="data\valorant\scene3.png" />
+    <None Include="settings\Project.props" />
+    <None Include="tests\reference.play" />
+    <None Include="tests\tour.play" />
+    <None Include="..\README.md" />
+    <None Include="..\thirdparty\imgui\LICENSE.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="data\ids.h" />
+    <ClInclude Include="headers\base.hpp" />
+    <ClInclude Include="headers\canvas.hpp" />
+    <ClInclude Include="headers\gpu.hpp" />
+    <ClInclude Include="headers\host.hpp" />
+    <ClInclude Include="headers\kern.hpp" />
+    <ClInclude Include="headers\menu.hpp" />
+    <ClInclude Include="headers\renderer.hpp" />
+    <ClInclude Include="headers\review.hpp" />
+    <ClInclude Include="headers\shape.hpp" />
+    <ClInclude Include="settings\products.hpp" />
+    <ClInclude Include="widgets\art.hpp" />
+    <ClInclude Include="..\thirdparty\imgui\imconfig.h" />
+    <ClInclude Include="..\thirdparty\imgui\imgui.h" />
+    <ClInclude Include="..\thirdparty\imgui\imgui_impl_dx11.h" />
+    <ClInclude Include="..\thirdparty\imgui\imgui_impl_win32.h" />
+    <ClInclude Include="..\thirdparty\imgui\imgui_internal.h" />
+    <ClInclude Include="..\thirdparty\imgui\imstb_rectpack.h" />
+    <ClInclude Include="..\thirdparty\imgui\imstb_textedit.h" />
+    <ClInclude Include="..\thirdparty\imgui\imstb_truetype.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="data\Destruction.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="gui.cpp" />
+    <ClCompile Include="helpers\canvas.cpp" />
+    <ClCompile Include="helpers\gpu.cpp" />
+    <ClCompile Include="helpers\host.cpp" />
+    <ClCompile Include="helpers\kern.cpp" />
+    <ClCompile Include="helpers\library.cpp" />
+    <ClCompile Include="helpers\player.cpp" />
+    <ClCompile Include="helpers\review.cpp" />
+    <ClCompile Include="helpers\shape.cpp" />
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="widgets\art.cpp" />
+    <ClCompile Include="..\thirdparty\imgui\imgui.cpp"><WarningLevel>Level3</WarningLevel></ClCompile>
+    <ClCompile Include="..\thirdparty\imgui\imgui_draw.cpp"><WarningLevel>Level3</WarningLevel></ClCompile>
+    <ClCompile Include="..\thirdparty\imgui\imgui_impl_dx11.cpp"><WarningLevel>Level3</WarningLevel></ClCompile>
+    <ClCompile Include="..\thirdparty\imgui\imgui_impl_win32.cpp"><WarningLevel>Level3</WarningLevel></ClCompile>
+    <ClCompile Include="..\thirdparty\imgui\imgui_tables.cpp"><WarningLevel>Level3</WarningLevel></ClCompile>
+    <ClCompile Include="..\thirdparty\imgui\imgui_widgets.cpp"><WarningLevel>Level3</WarningLevel></ClCompile>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+</Project>

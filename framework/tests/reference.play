@@ -1,0 +1,176 @@
+0 units 0 0
+0 cmd window 0 0
+0 move 600 321
+161 move 607 321
+162 down
+166 up
+170 move 607 321
+183 text O
+189 text n
+194 text i
+317 move 600 371
+318 down
+322 up
+326 move 600 371
+371 text 1
+377 text 2
+382 text 3
+469 move 654 419
+470 down
+474 up
+478 move 654 419
+589 move 605 332
+639 move 764 190
+656 wheel -1
+698 move 461 389
+738 move 130 418
+742 wheel 1
+785 move 142 294
+797 move 145 295
+862 move 542 82
+863 down
+866 up
+870 move 542 82
+957 move 150 293
+958 down
+962 up
+966 move 150 293
+1015 move 680 188
+1051 move 199 133
+1052 down
+1056 up
+1060 move 199 133
+1188 move 515 206
+1189 down
+1193 up
+1197 move 515 206
+1252 move 423 397
+1332 move 181 383
+1333 down
+1336 up
+1340 move 181 383
+1460 move 698 428
+1634 move 532 479
+1728 move 729 424
+1729 down
+1732 up
+1736 move 729 424
+2138 key Escape down
+2142 key Escape up
+2312 key Escape down
+2315 key Escape up
+2344 key Escape down
+2347 key Escape up
+2421 move 151 115
+2422 down
+2426 up
+2429 move 151 115
+2485 key Escape down
+2488 key Escape up
+2594 move 680 145
+2595 down
+2599 up
+2603 move 680 145
+2787 key Escape down
+2790 key Escape up
+2842 move 703 323
+2843 down
+2846 up
+2850 move 703 323
+3297 move 729 424
+3298 down
+3302 up
+3306 move 729 424
+3428 key Escape down
+3431 key Escape up
+3465 key Escape down
+3468 key Escape up
+3519 key Escape down
+3523 key Escape up
+3619 move 430 210
+3620 down
+3623 up
+3627 move 430 210
+3708 move 120 143
+3709 down
+3712 up
+3716 move 120 143
+3782 move 620 207
+3783 down
+3787 up
+3791 move 620 207
+3812 move 430 390
+3813 down
+3816 up
+3820 move 430 390
+4119 move 691 153
+4120 down
+4123 up
+4127 move 691 153
+4708 move 729 424
+4709 down
+4712 up
+4716 move 729 424
+5306 key Escape down
+5310 key Escape up
+5519 key Escape down
+5522 key Escape up
+5604 move 690 331
+5605 down
+5608 up
+5612 move 690 331
+6396 move 729 424
+6397 down
+6400 up
+6404 move 729 424
+6598 key Escape down
+6602 key Escape up
+6687 key Escape down
+6691 key Escape up
+6732 move 186 109
+6733 down
+6737 up
+6741 move 186 109
+6777 move 438 205
+6778 down
+6782 up
+6785 move 438 205
+6822 move 463 387
+6823 down
+6826 up
+6830 move 463 387
+7078 key Escape down
+7082 key Escape up
+7198 move 410 269
+7199 down
+7202 up
+7206 move 410 269
+7623 key Escape down
+7626 key Escape up
+7722 wheel -1
+7772 move 353 460
+7817 move 540 290
+7818 down
+7821 up
+7825 move 540 290
+7870 wheel 1
+7965 move 256 80
+7966 down
+7970 up
+7973 move 256 80
+8068 move 200 439
+8213 move 824 81
+8214 down
+8217 up
+8221 move 824 81
+8266 wheel -1
+8312 move 256 290
+8313 down
+8316 up
+8320 move 256 290
+8366 wheel 1
+8460 move 543 80
+8461 down
+8464 up
+8468 move 543 80
+8613 move 240 295
